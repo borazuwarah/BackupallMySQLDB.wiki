@@ -1,0 +1,1 @@
+este es el pie para las paginas
